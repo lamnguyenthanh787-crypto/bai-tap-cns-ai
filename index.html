@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <!-- SEO Meta Tags -->
+  <title>Báo cáo Học tập Tương tác | Nhập môn Công nghệ số & Ứng dụng AI</title>
+  <meta name="description" content="Website Portfolio học thuật dưới dạng Báo cáo tương tác kỹ thuật số môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo. Thực hiện bởi Nguyễn Thanh Lâm.">
+  <meta name="keywords" content="Portfolio, Công nghệ số, Trí tuệ nhân tạo, AI, Báo cáo học tập, Nguyễn Thanh Lâm, K28 CNTT">
+  <meta name="author" content="Nguyễn Thanh Lâm">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Báo cáo Học tập Tương tác | Nhập môn Công nghệ số & AI">
+  <meta property="og:description" content="Khám phá hành trình nghiên cứu, ứng dụng công nghệ số và đạo đức AI qua các dự án thực tế của Nguyễn Thanh Lâm.">
+  <meta property="og:image" content="img/avt.jpg">
+  <meta property="og:url" content="./index.html">
+
+  <!-- Web Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JSON-LD Schema Markup for Academic Portfolio -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AcademicArticle",
+    "headline": "Báo cáo Học tập Tương tác - Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo",
+    "description": "Báo cáo tổng kết hành trình học tập, lưu trữ minh chứng, và đánh giá năng lực công nghệ số kết hợp AI của sinh viên Nguyễn Thanh Lâm.",
+    "author": {
+      "@type": "Person",
+      "name": "Nguyễn Thanh Lâm",
+      "jobTitle": "Sinh viên",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Trường Đại học Công nghệ - ĐHQGHN"
+      }
+    },
+    "publisher": {
+      "@type": "EducationalOrganization",
+      "name": "Trường Đại học Công nghệ - ĐHQGHN"
+    },
+    "datePublished": "2026-06-06"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen" aria-hidden="true">
+    <div class="loader-container">
+      <div class="loader-spinner"></div>
+      <div class="loader-text">Đang tải dữ liệu báo cáo...</div>
+      <div class="loader-percent">0%</div>
+    </div>
+  </div>
+
+  <!-- Reading Progress Bar -->
+  <div id="reading-progress" aria-hidden="true"></div>
+
+  <!-- Custom Cursor -->
+  <div id="custom-cursor" aria-hidden="true"></div>
+
+  <!-- Mobile Header Navigation -->
+  <header class="mobile-header" aria-label="Thanh điều hướng di động">
+    <button class="menu-toggle" id="menu-toggle" aria-label="Mở danh mục mục lục" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+    <span class="mobile-title">DIGITAL REPORT</span>
+    <button class="theme-toggle" id="mobile-theme-toggle" aria-label="Chuyển chế độ sáng tối">
+      <!-- Sun Icon -->
+      <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="5"></circle>
+        <line x1="12" y1="1" x2="12" y2="3"></line>
+        <line x1="12" y1="21" x2="12" y2="23"></line>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+        <line x1="1" y1="12" x2="3" y2="12"></line>
+        <line x1="21" y1="12" x2="23" y2="12"></line>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+      </svg>
+      <!-- Moon Icon -->
+      <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+      </svg>
+    </button>
+  </header>
+
+  <!-- Main Grid Layout -->
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation (Sticky Table of Contents) -->
+    <aside class="sidebar" id="sidebar" aria-label="Danh mục tài liệu">
+      <div class="sidebar-header">
+        <div class="student-profile">
+          <div class="avatar-container">
+            <img src="img/avt.jpg" alt="Nguyễn Thanh Lâm - Ảnh đại diện" class="student-avatar" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22%230F766E%22/><text x=%2250%22 y=%2258%22 font-size=%2236%22 font-family=%22Poppins%22 fill=%22white%22 text-anchor=%22middle%22 font-weight=%22bold%22>NTL</text></svg>'">
+            <span class="active-badge" title="Đang trực tuyến"></span>
+          </div>
+          <div class="student-info-mini">
+            <span class="student-name" id="sb-student-name">Đang tải...</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="toc-nav" aria-label="Mục lục bài viết">
+        <div class="toc-section-title">MỤC LỤC BÁO CÁO</div>
+        <ul class="toc-list" id="toc-list">
+          <li><a href="#cover" class="toc-link active">Trang bìa</a></li>
+          <li><a href="#introduction" class="toc-link">Lời mở đầu</a></li>
+          <!-- Chapters links will be injected here dynamically -->
+          <li class="toc-divider">NỘI DUNG CHUYÊN ĐỀ</li>
+          <li id="toc-chapters-container"></li>
+          <li class="toc-divider">ĐÁNH GIÁ & TÀI NGUYÊN</li>
+          <li><a href="#skills-center" class="toc-link">Ma trận Kỹ năng</a></li>
+          <li><a href="#executive-summary" class="toc-link">Tổng kết Học phần</a></li>
+          <li><a href="#appendix" class="toc-link">Phụ lục Minh chứng</a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="settings-panel">
+          <button class="theme-toggle btn-settings" id="sidebar-theme-toggle" aria-label="Chuyển đổi giao diện sáng tối">
+            <span class="icon-wrapper">
+              <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line></svg>
+              <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </span>
+            <span class="theme-text">Giao diện Sáng</span>
+          </button>
+          
+          <button class="cursor-toggle btn-settings" id="cursor-toggle" aria-label="Bật tắt con trỏ chuột tùy biến">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z"></path>
+              <path d="M13 13l6 6"></path>
+            </svg>
+            <span class="cursor-text">Con trỏ: Bật</span>
+          </button>
+        </div>
+        <div class="footer-copyright">
+          © 2026. Made with AI.
+        </div>
+      </div>
+    </aside>
+
+    <!-- Overlay when sidebar opened in mobile -->
+    <div class="sidebar-overlay" id="sidebar-overlay" aria-hidden="true"></div>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="main-content">
+
+      <!-- COVER SECTION (Trang bìa) -->
+      <section id="cover" class="cover-section scroll-spy-section" aria-label="Trang bìa báo cáo">
+        <div class="cover-pattern" aria-hidden="true"></div>
+        <div class="cover-content">
+          <div class="cover-badge">BÁO CÁO HỌC THUẬT KỸ THUẬT SỐ CHUYÊN SÂU</div>
+          
+          <h1 class="cover-title">
+            <span class="line-1">NHẬP MÔN CÔNG NGHỆ SỐ</span>
+            <span class="line-2">&amp; ỨNG DỤNG TRÍ TUỆ NHÂN TẠO</span>
+          </h1>
+          
+          <p class="cover-subtitle">
+            <span id="typing-text"></span><span class="typing-cursor">|</span>
+          </p>
+
+          <!-- Student Profile Card (Hero) -->
+          <div class="profile-card">
+            <div class="profile-card-header">
+              <img src="img/avt.jpg" alt="Nguyễn Thanh Lâm" class="profile-card-avatar" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22%230F766E%22/><text x=%2250%22 y=%2258%22 font-size=%2236%22 font-family=%22Poppins%22 fill=%22white%22 text-anchor=%22middle%22 font-weight=%22bold%22>NTL</text></svg>'">
+              <div>
+                <h2 class="student-card-name" id="hero-student-name">Đang tải...</h2>
+                <p class="student-card-school" id="hero-student-school">Đang tải...</p>
+              </div>
+            </div>
+            <div class="profile-card-grid" style="grid-template-columns: repeat(2, 1fr);">
+              <div class="profile-detail">
+                <span class="label">Ngành</span>
+                <span class="value" id="hero-student-major">Đang tải...</span>
+              </div>
+              <div class="profile-detail">
+                <span class="label">Sở thích</span>
+                <span class="value" id="hero-student-hobbies">Đang tải...</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Animated Statistics Counters -->
+          <div class="stats-grid" id="stats-grid">
+            <!-- Stats items will be injected here -->
+          </div>
+
+          <div class="scroll-indicator" aria-hidden="true">
+            <span class="scroll-mouse">
+              <span class="scroll-wheel"></span>
+            </span>
+            <span class="scroll-text">Cuộn xuống để đọc báo cáo</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- LỜI MỞ ĐẦU SECTION -->
+      <section id="introduction" class="intro-section scroll-spy-section container-fluid">
+        <div class="section-label">00 // MỞ ĐẦU</div>
+        <h2 class="section-title" id="intro-title">Đang tải...</h2>
+        <h3 class="section-subtitle" id="intro-subtitle">Đang tải...</h3>
+        
+        <div class="editorial-grid">
+          <div class="editorial-body" id="intro-paragraphs">
+            <!-- Paragraphs injected dynamically -->
+          </div>
+          
+          <div class="editorial-sidebar">
+            <div class="highlights-box">
+              <h4 class="highlights-title">Trọng tâm Nghiên cứu</h4>
+              <div class="highlights-list" id="intro-highlights">
+                <!-- Highlights injected dynamically -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTERS CONTAINER (Chương 1 đến 6 sẽ được render động ở đây) -->
+      <div id="chapters-container"></div>
+
+      <!-- TRUNG TÂM KỸ NĂNG (Skill Matrix Center) -->
+      <section id="skills-center" class="skills-section scroll-spy-section container-fluid">
+        <div class="section-label">07 // NĂNG LỰC SỐ</div>
+        <h2 class="section-title">Trung tâm Đánh giá Kỹ năng</h2>
+        <h3 class="section-subtitle">Ma trận phân tích kỹ năng số và năng lực Prompt Engineering</h3>
+
+        <div class="skills-grid">
+          <div class="skills-chart-box card">
+            <h4 class="card-title">Biểu đồ Mạng nhện Kỹ năng (Radar Chart)</h4>
+            <div class="chart-wrapper">
+              <!-- Radar Chart SVG generated dynamically -->
+              <svg id="radar-chart-svg" viewBox="0 0 400 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <!-- Will be drawn dynamically by Javascript -->
+              </svg>
+            </div>
+            <div class="chart-legend" id="chart-legend">
+              <!-- Legend items injected dynamically -->
+            </div>
+          </div>
+
+          <div class="skills-details-box">
+            <h4 class="details-box-title">Đánh giá Chi tiết Chỉ số Năng lực</h4>
+            <div class="skills-list" id="skills-bars-container">
+              <!-- Skills progress bars and descriptions injected dynamically -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TỔNG KẾT HỌC PHẦN (Executive Summary) -->
+      <section id="executive-summary" class="summary-section scroll-spy-section container-fluid">
+        <div class="section-label">08 // KẾT LUẬN</div>
+        <h2 class="section-title" id="summary-title">Tổng kết &amp; Đánh giá Học phần</h2>
+        <h3 class="section-subtitle" id="summary-subtitle">Bản tóm tắt quản trị (Executive Summary) về hành trình học tập</h3>
+
+        <div class="summary-grid">
+          <div class="summary-card card color-primary-light">
+            <h4 class="summary-card-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="title-icon"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              Tri thức &amp; Kỹ năng đạt được
+            </h4>
+            <ul class="summary-list" id="summary-lessons">
+              <!-- Injected dynamically -->
+            </ul>
+          </div>
+
+          <div class="summary-card card color-accent-light">
+            <h4 class="summary-card-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="title-icon"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+              Khó khăn &amp; Rào cản gặp phải
+            </h4>
+            <ul class="summary-list" id="summary-challenges">
+              <!-- Injected dynamically -->
+            </ul>
+          </div>
+
+          <div class="summary-card card">
+            <h4 class="summary-card-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="title-icon"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+              Thành tựu và Kết quả
+            </h4>
+            <ul class="summary-list" id="summary-achievements">
+              <!-- Injected dynamically -->
+            </ul>
+          </div>
+
+          <div class="summary-card card">
+            <h4 class="summary-card-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="title-icon"><polygon points="12 2 2 22 22 22"></polygon></svg>
+              Định hướng &amp; Mục tiêu tương lai
+            </h4>
+            <ul class="summary-list" id="summary-future">
+              <!-- Injected dynamically -->
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PHỤ LỤC (Academic Resource Center) -->
+      <section id="appendix" class="appendix-section scroll-spy-section container-fluid">
+        <div class="section-label">09 // PHỤ LỤC</div>
+        <h2 class="section-title">Trung tâm Tài nguyên &amp; Lưu trữ Minh chứng</h2>
+        <h3 class="section-subtitle">Kho tài liệu báo cáo khoa học tích hợp đầy đủ công cụ quản lý văn bản số</h3>
+
+        <div class="repo-container card">
+          <div class="repo-toolbar">
+            <div class="search-box-wrapper">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <input type="text" id="repo-search" class="search-input" placeholder="Tìm kiếm tên tài liệu, bài tập, mô tả...">
+            </div>
+            <div class="filter-wrapper">
+              <span class="filter-label">Bộ lọc:</span>
+              <button class="filter-btn active" data-filter="all">Tất cả</button>
+              <button class="filter-btn" data-filter="PDF">PDF</button>
+            </div>
+          </div>
+
+          <div class="repo-table-container">
+            <table class="repo-table" id="repo-table">
+              <thead>
+                <tr>
+                  <th scope="col">Tài liệu minh chứng</th>
+                  <th scope="col">Mô tả chi tiết</th>
+                  <th scope="col">Định dạng</th>
+                  <th scope="col">Ngày nộp</th>
+                  <th scope="col">Thao tác</th>
+                </tr>
+              </thead>
+              <tbody id="repo-tbody">
+                <!-- Repo rows injected dynamically -->
+              </tbody>
+            </table>
+            <div id="repo-no-results" class="no-results" style="display: none;">
+              Không tìm thấy tài liệu nào khớp với từ khóa tìm kiếm.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Footer -->
+      <footer class="main-footer">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <span class="logo-accent">//</span> ACADEMIC PORTFOLIO
+            </div>
+            <p class="footer-desc">
+              Báo cáo học tập kỹ thuật số chất lượng cao được thiết kế nhằm phản ánh đầy đủ năng lực số, tư duy ứng dụng trí tuệ nhân tạo có trách nhiệm và liêm chính học thuật.
+            </p>
+          </div>
+          <div class="footer-meta">
+            <h4 class="footer-title">Thông tin Sinh viên</h4>
+            <p id="footer-student-name">Đang tải...</p>
+            <p id="footer-student-school">Đang tải...</p>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-title">Học phần</h4>
+            <p>Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</p>
+            <p>Năm học 2025 - 2026</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="copyright">Bản quyền © 2026 Nguyễn Thanh Lâm. Mọi quyền được bảo lưu.</p>
+          <div class="tech-stack-badges">
+            <span>HTML5 Semantic</span>
+            <span>CSS3 Grid/Flex</span>
+            <span>Vanilla JS ES6</span>
+            <span>JSON-LD SEO</span>
+          </div>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- PDF VIEWER MODAL -->
+  <div id="pdf-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pdf-modal-title" style="display: none;">
+    <div class="modal-overlay" id="pdf-modal-overlay"></div>
+    <div class="modal-container pdf-viewer-container">
+      <div class="pdf-viewer-header">
+        <div class="pdf-title-container">
+          <svg class="file-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          <h3 class="pdf-modal-title" id="pdf-modal-title">Xem minh chứng PDF</h3>
+        </div>
+        
+        <!-- Document Toolbar (Notion & Drive style) -->
+        <div class="pdf-toolbar">
+          <button class="toolbar-btn" id="pdf-zoom-in" title="Phóng to">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+          </button>
+          <button class="toolbar-btn" id="pdf-zoom-out" title="Thu nhỏ">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+          </button>
+          <button class="toolbar-btn" id="pdf-fullscreen" title="Toàn màn hình">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path></svg>
+          </button>
+          <a href="#" class="toolbar-btn download-btn-link" id="pdf-download" download title="Tải xuống PDF">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          </a>
+          <button class="modal-close" id="pdf-modal-close" aria-label="Đóng cửa sổ xem PDF">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+      
+      <div class="pdf-viewer-body">
+        <iframe src="" id="pdf-iframe" title="Trình xem văn bản PDF học thuật" type="application/pdf"></iframe>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="back-to-top" class="back-to-top-btn" aria-label="Quay lại đầu trang" title="Quay lại đầu trang">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Javascript Bundle -->
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,353 @@
+{
+  "student": {
+    "fullName": "NGUYỄN THANH LÂM",
+    "subjectName": "Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo",
+    "avatar": "img/avt.jpg",
+    "university": "Trường Đại học Công nghệ - ĐHQGHN",
+    "major": "Kĩ thuật Máy tính",
+    "hobbies": "Lập trình nhúng, Vi mạch bán dẫn, Robotics"
+  },
+  "stats": [
+    { "label": "Chương Học", "value": "06" },
+    { "label": "Bản Báo Cáo PDF", "value": "06" },
+    { "label": "Kỹ Năng Số Tích Lũy", "value": "07" },
+    { "label": "Ứng Dụng AI", "value": "10+" }
+  ],
+  "introduction": {
+    "title": "LỜI MỞ ĐẦU",
+    "subtitle": "Kỷ nguyên số và Hành trình Kiến tạo Tri thức tại UET",
+    "paragraphs": [
+      "Trong bối cảnh cuộc Cách mạng Công nghiệp lần thứ tư đang diễn ra mạnh mẽ, công nghệ số và trí tuệ nhân tạo (AI) đã vượt ra ngoài phạm vi của những công cụ kỹ thuật thuần túy, trở thành động lực cốt lõi định hình lại phương thức tư duy, học tập và làm việc của con người. Học phần 'Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo' tại Trường Đại học Công nghệ - ĐHQGHN không chỉ cung cấp những khái niệm nền tảng, mà còn mở ra không gian thực hành sáng tạo, giúp sinh viên trang bị năng lực số (Digital Literacy) thiết yếu cho hành trình học tập suốt đời.",
+      "Báo cáo học tập tương tác này được thiết kế như một minh chứng toàn diện cho quá trình nghiên cứu, ứng dụng và phản tư của bản thân qua sáu chương chuyên đề thực hành thực tế. Từ việc làm chủ các thao tác hệ thống cơ bản, thiết lập chiến lược tổ chức dữ liệu cá nhân khoa học, tối ưu hóa câu lệnh prompt phục vụ giải quyết bài toán đại số và lập trình, cho đến việc hợp tác nhóm hiệu quả cho dự án viết code tính điểm GPA, sáng tạo nội dung số về lộ trình IC Design, và thực thi các chuẩn mực liêm chính học thuật trong nghiên cứu biến đổi khí hậu.",
+      "Thông qua báo cáo này, tôi hy vọng sẽ trình bày không chỉ kết quả học thuật khô khan, mà là một câu chuyện có tính kết nối sâu sắc về việc làm chủ công nghệ, thích ứng nhanh nhạy với AI và định hình phong cách làm việc chuyên nghiệp, có trách nhiệm của một sinh viên công nghệ."
+    ],
+    "highlights": [
+      {
+        "title": "Năng lực thao tác số",
+        "description": "Làm chủ hệ điều hành, cấu trúc thư mục phân cấp và quản lý tài nguyên khoa học."
+      },
+      {
+        "title": "Khai thác dữ liệu học thuật",
+        "description": "Vận dụng tối ưu các công cụ tìm kiếm học thuật nâng cao, đánh giá CRAAP và Prompt Engineering."
+      },
+      {
+        "title": "Ứng dụng AI có trách nhiệm",
+        "description": "Thực thi các nguyên tắc đạo đức AI và đảm bảo tính liêm chính trong học thuật công nghệ."
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "chapterNum": "CHƯƠNG 01",
+      "title": "Bài tập 1 - Bài 1: Máy tính và các thiết bị ngoại vi",
+      "subtitle": "Thực hành kỹ năng cơ bản quản lý tệp tin và thao tác hệ thống trên ổ đĩa",
+      "intro": "Chương này ghi lại các kỹ năng thực hành nền tảng về hệ điều hành và quản lý tài nguyên máy tính. Tập trung vào các thao tác cơ bản như quản lý tệp tin, đổi tên, sao chép, di chuyển và khôi phục dữ liệu trên ổ đĩa vật lý thông qua File Explorer.",
+      "objectives": [
+        "Làm chủ trình quản lý tệp tin File Explorer bằng phím tắt hệ thống (Windows + E).",
+        "Thực hành tạo lập và tổ chức thư mục làm việc chuẩn hóa trên ổ đĩa D.",
+        "Nắm vững sự khác biệt giữa xóa thường (Recycle Bin) và xóa vĩnh viễn (Shift + Delete) cùng cơ chế khôi phục dữ liệu."
+      ],
+      "mainContent": [
+        "**Thao tác cơ bản:** Sử dụng phím tắt để mở File Explorer nhanh chóng và truy cập trực tiếp vào phân vùng làm việc.",
+        "**Quản lý thư mục:** Thiết lập cấu trúc thư mục học tập chuẩn hóa có tên dạng `ThucHanh_NguyenThanhLam` trên ổ đĩa.",
+        "**Tạo và đổi tên tập tin:** Thực hành tạo file văn bản `GhiChu.txt` và chuyển đổi thành tập tin quan trọng `GhiChuQuanTrong.txt`.",
+        "**Sao chép và di chuyển (Copy & Cut):** Di chuyển dữ liệu vào thư mục con `TaiLieu` để cô lập và phân loại tệp tin sạch sẽ."
+      ],
+      "workflow": [
+        "Mở trình quản lý tệp tin File Explorer bằng tổ hợp phím tắt nhanh.",
+        "Tạo thư mục thực hành cá nhân tại đường dẫn phân vùng ổ đĩa đã chọn.",
+        "Tạo tệp tin nháp, đổi tên thành tệp chính thức và lập thư mục con.",
+        "Thực hiện Copy tệp tin vào thư mục con và di chuyển (Cut) tệp tin khác để so sánh.",
+        "Thực hiện xóa tệp tin nháp vào thùng rác và xóa vĩnh viễn tệp tin khác bằng Shift+Delete.",
+        "Vào Recycle Bin tiến hành khôi phục (Restore) tệp tin về vị trí cũ."
+      ],
+      "tools": ["Windows File Explorer", "Notepad (Tạo tệp văn bản)", "Snipping Tool (Chụp minh chứng)", "Ổ đĩa vật lý D:"],
+      "evidence": "Baitap/bai1.pdf",
+      "outcomes": [
+        "Hình thành thói quen sử dụng phím tắt và thao tác tệp tin chính xác, nhanh chóng.",
+        "Tạo lập hệ thống lưu trữ khoa học, tránh thất lạc tài liệu học tập.",
+        "Nắm vững cơ chế lưu trữ đệm của Recycle Bin để phòng ngừa mất mát dữ liệu."
+      ],
+      "lessons": [
+        "Việc dọn dẹp và phân loại thư mục ngay từ khâu khởi tạo giúp tiết kiệm đáng kể thời gian tìm kiếm sau này.",
+        "Xóa bằng Shift + Delete sẽ giải phóng dung lượng ổ cứng ngay lập tức nhưng không thể khôi phục bằng phương pháp thông thường, cần cẩn trọng."
+      ],
+      "transition": "Khi đã làm chủ các thao tác quản lý tệp tin cơ bản trên hệ điều hành, bước tiếp theo là xây dựng một chiến lược tổ chức dữ liệu cá nhân có hệ thống và bền vững hơn trên quy mô lớn."
+    },
+    {
+      "id": "c2",
+      "chapterNum": "CHƯƠNG 02",
+      "title": "Bài tập 2 - Bài 2: Khai thác dữ liệu và thông tin",
+      "subtitle": "Báo cáo kỹ năng tìm kiếm và đánh giá thông tin học thuật về AI trong An toàn thông tin",
+      "intro": "Chương này ghi nhận quá trình thực hành kỹ năng tìm kiếm và đánh giá tính chính xác, khách quan của các tài liệu khoa học về chủ đề 'Ứng dụng và Thách thức của Trí tuệ nhân tạo (AI) trong An toàn Thông tin'. Tập trung sử dụng các cơ sở dữ liệu học thuật uy tín và bộ lọc tiêu chí chuyên sâu.",
+      "objectives": [
+        "Xác định phạm vi tìm kiếm chuyên sâu về ứng dụng AI trong ngăn ngừa mã độc và an ninh mạng.",
+        "Khai thác hiệu quả hơn 4 loại nguồn dữ liệu chính thống bao gồm Google Scholar, IEEE Xplore, ScienceDirect và các báo cáo ngành.",
+        "Vận dụng hệ thống 5 tiêu chí đánh giá độ tin cậy để kiểm chứng tính học thuật và xếp hạng độ tin cậy cho 11 tài liệu tham khảo."
+      ],
+      "mainContent": [
+        "**Giới thiệu và Phạm vi tìm kiếm:** Tập trung vào cách AI phát hiện mã độc và ngăn chặn xâm nhập mạng, các lỗ hổng của chính hệ thống AI (tấn công đối kháng Adversarial attacks), và xu hướng phát triển bảo mật trong 5 năm trở lại đây.",
+        "**Nguồn và Phương pháp tìm kiếm:** Sử dụng từ khóa chuyên ngành học thuật trên các cơ sở dữ liệu Google Scholar, IEEE Xplore, ScienceDirect; trích xuất bài viết bình duyệt từ tạp chí chuyên ngành danh tiếng (IEEE, Elsevier), sách chuyên khảo (Springer, CRC Press) và báo cáo mở uy tín (CISA, Gartner, MIT Technology Review).",
+        "**5 Tiêu chí Thẩm định:** Đánh giá độ tin cậy dựa trên: (1) Trình độ tác giả (ĐH lớn, viện nghiên cứu); (2) Uy tín tạp chí/NXB (IEEE, Elsevier, Springer); (3) Phương pháp nghiên cứu (số liệu thực nghiệm rõ ràng: Accuracy, Precision, Recall); (4) Số lượng trích dẫn khoa học; (5) Tính cập nhật (từ năm 2018).",
+        "**Bảng tổng hợp & Đánh giá 11 nguồn:** Tổng hợp thành công 11 tài liệu tham khảo (6 bài báo khoa học, 2 sách chuyên khảo, 3 báo cáo mở). Trong đó, các tài liệu của Xin Y. (2018), Dasgupta D. (2020), Martins N. (2022) đạt mức tin cậy CAO nhờ phương pháp thực nghiệm minh bạch và chỉ số trích dẫn vượt trội."
+      ],
+      "workflow": [
+        "Xác định chủ đề nghiên cứu và khoanh vùng phạm vi tìm kiếm cụ thể về AI và Cybersecurity.",
+        "Truy cập các cơ sở dữ liệu học thuật như Google Scholar, IEEE Xplore và ScienceDirect.",
+        "Thực thi các chuỗi tìm kiếm nâng cao bằng từ khóa và toán tử để lọc các bài viết chất lượng cao.",
+        "Thiết lập hệ thống tiêu chí chấm điểm độ tin cậy (Tác giả, NXB, Phương pháp, Trích dẫn, Cập nhật).",
+        "Phân tích, phân loại nguồn và lập bảng đánh giá chi tiết cho 11 tài liệu tham khảo đã chọn.",
+        "Hoàn thiện danh mục trích dẫn theo định dạng chuẩn Harvard và viết báo cáo minh chứng."
+      ],
+      "tools": ["Google Scholar", "IEEE Xplore", "ScienceDirect", "Mendeley / Zotero (Quản lý trích dẫn)", "Gartner & CISA Reports"],
+      "evidence": "Baitap/bai2.pdf",
+      "outcomes": [
+        "Thu thập và phân loại thành công 11 tài liệu tham khảo chất lượng cao (6 bài báo khoa học, 2 sách chuyên khảo, 3 báo cáo uy tín).",
+        "Nắm vững kỹ năng thẩm định thông tin khoa học, loại bỏ các nguồn tin thiếu kiểm chứng hoặc lỗi thời.",
+        "Xây dựng danh mục tài liệu tham khảo chuẩn Harvard phục vụ nghiên cứu chuyên sâu về an toàn thông tin."
+      ],
+      "lessons": [
+        "Tốc độ thay đổi công nghệ trong ngành AI rất nhanh; do đó, các tài liệu xuất bản trong 5 năm trở lại đây có giá trị thực tiễn cao hơn nhiều.",
+        "Việc kiểm chứng số liệu thực nghiệm (độ chính xác Accuracy, Precision, Recall) là bước then chốt để phát hiện các báo cáo mang tính quảng cáo thương mại."
+      ],
+      "transition": "Làm chủ kỹ năng khai thác và đánh giá nguồn dữ liệu số giúp chúng ta xây dựng nền tảng tri thức học thuật vững chắc để bước vào nghiên cứu chuyên sâu về các công nghệ AI tiên tiến."
+    },
+    {
+      "id": "c3",
+      "chapterNum": "CHƯƠNG 03",
+      "title": "Bài tập 2 - Bài 3: Tổng quan về trí tuệ nhân tạo",
+      "subtitle": "Khai thác sức mạnh Prompt Engineering phục vụ tóm tắt tri thức và lập trình",
+      "intro": "Chương này tập trung vào việc nghiên cứu và thực hành Prompt Engineering. Vận dụng các kỹ thuật thiết lập câu lệnh từ cơ bản, cải tiến đến nâng cao để tương tác hiệu quả với các mô hình ngôn ngữ lớn (LLMs), tối ưu hóa các tác vụ học tập.",
+      "objectives": [
+        "Vận dụng kỹ năng thiết lập câu lệnh theo 3 cấp độ (Cơ bản, Cải tiến, Nâng cao).",
+        "Áp dụng kỹ thuật Role-playing (Đóng vai) và Chain-of-thought (Tư duy từng bước) để xử lý các khái niệm học thuật phức tạp.",
+        "Phân tích các nguyên tắc cốt lõi giúp viết prompt hiệu quả và giảm thiểu ảo giác của AI."
+      ],
+      "mainContent": [
+        "**Tác vụ 1 (Tóm tắt OOP):** So sánh các phiên bản prompt giải thích tính chất OOP trong Java. Prompt nâng cao sử dụng kỹ thuật đóng vai giảng viên UET để giải thích bằng ẩn dụ đời thực không dùng code.",
+        "**Tác vụ 2 (Giải thích Đại số):** Thiết lập prompt Chain-of-thought để giải thích khái niệm Trị riêng (Eigenvalue) và Vector riêng (Eigenvector) thông qua phép ẩn dụ co giãn vật thể.",
+        "**Tác vụ 3 (Tạo bài tập Toán rời rạc):** Tạo bộ câu hỏi quy nạp toán học bằng prompt kiểm soát định dạng đầu ra (Output Formatting) chỉ cung cấp gợi ý giải mà không giải sẵn.",
+        "**Phân tích nguyên tắc Prompt:** Đúc kết 5 nguyên tắc: Cụ thể & Rõ ràng, Cung cấp bối cảnh, Đóng vai chuyên gia, Tư duy từng bước, và Định dạng kết quả."
+      ],
+      "workflow": [
+        "Lựa chọn 3 tác vụ học tập có độ khó tăng dần (OOP Java, Đại số tuyến tính, Toán rời rạc).",
+        "Viết và thử nghiệm 3 phiên bản câu lệnh (prompt) cho mỗi tác vụ trên Google Gemini.",
+        "Chụp ảnh màn hình minh họa kết quả phản hồi của AI cho từng cấp độ.",
+        "Phân tích lý do tại sao prompt nâng cao mang lại kết quả vượt trội so với prompt cơ bản.",
+        "Đúc kết các mẹo viết câu lệnh tối ưu vào báo cáo."
+      ],
+      "tools": ["Google Gemini", "ChatGPT (Đối chiếu phản hồi)", "Microsoft Word", "Figma (Vẽ sơ đồ phân tích)"],
+      "evidence": "Baitap/bai3.pdf",
+      "outcomes": [
+        "Năng lực giao tiếp với mô hình AI được nâng cao rõ rệt, kết quả trả về đúng trọng tâm mong muốn.",
+        "Xây dựng thành công tài liệu tự học lập trình Java và Toán rời rạc chất lượng cao nhờ AI.",
+        "Làm chủ các kỹ thuật Prompt nâng cao phục vụ nghiên cứu học thuật lâu dài."
+      ],
+      "lessons": [
+        "AI thường đưa ra kết quả lan man nếu câu lệnh thiếu bối cảnh và vai trò cụ thể của người trả lời.",
+        "Kỹ thuật Chain-of-thought bắt buộc AI tư duy từng bước, giúp cấu trúc lập luận logic và chính xác hơn."
+      ],
+      "transition": "Làm chủ kỹ năng tương tác cá nhân với AI giúp chúng ta làm việc hiệu quả hơn. Tuy nhiên, trong môi trường đại học, chúng ta cần kết hợp năng lực cá nhân với các công cụ hợp tác số để vận hành dự án nhóm."
+    },
+    {
+      "id": "c4",
+      "chapterNum": "CHƯƠNG 04",
+      "title": "Bài tập 3 - Bài 4: Giao tiếp và hợp tác trong môi trường số",
+      "subtitle": "Vận hành công cụ cộng tác trực tuyến cho dự án nhóm lập trình chương trình tính GPA",
+      "intro": "Chương này trình bày quy trình sử dụng các nền tảng số để quản lý công việc và cộng tác trực tuyến trong một dự án nhóm thực tế. Dự án thực hành là xây dựng chương trình Python tính toán điểm GPA tích lũy cho sinh viên.",
+      "objectives": [
+        "Ứng dụng công cụ quản lý tác vụ để phân chia và theo dõi nhiệm vụ của từng thành viên nhóm.",
+        "Sử dụng nền tảng soạn thảo đám mây để cùng viết mã nguồn Python và theo dõi lịch sử phiên bản.",
+        "Thiết lập kênh giao tiếp trực tuyến chuyên nghiệp để thảo luận, giải quyết xung đột mã nguồn."
+      ],
+      "mainContent": [
+        "**Phân chia nhiệm vụ:** Nguyễn Trọng Linh chịu trách nhiệm viết hàm nhập liệu (Input Validator), Nguyễn Thanh Lâm viết hàm tính điểm GPA tích lũy, các thành viên khác kiểm thử.",
+        "**Soạn thảo cộng tác:** Sử dụng Google Colab cho phép các thành viên viết code song song và lưu trữ lịch sử chỉnh sửa chi tiết.",
+        "**Giao tiếp nhóm:** Sử dụng Discord để tạo các kênh chat thảo luận kỹ thuật, chia sẻ link tài liệu và tổ chức họp voice chốt thuật toán.",
+        "**Lưu trữ mã nguồn:** Quản lý và chia sẻ sản phẩm hoàn thiện qua kho lưu trữ GitHub và liên kết Google Drive."
+      ],
+      "workflow": [
+        "Thành lập nhóm và thống nhất đề tài viết chương trình Python tính điểm GPA.",
+        "Thiết lập kênh Discord nhóm và phân chia vai trò cụ thể.",
+        "Tạo file Google Colab chung, phân quyền biên tập cho tất cả các thành viên.",
+        "Viết code song song, tích hợp các đoạn mã và giải quyết lỗi xung đột logic trực tiếp.",
+        "Kiểm thử chương trình với các bộ dữ liệu điểm số thực tế.",
+        "Đóng gói mã nguồn, đẩy lên GitHub repository và hoàn thiện báo cáo minh chứng."
+      ],
+      "tools": ["Google Colab", "GitHub (Quản lý mã nguồn)", "Discord (Giao tiếp)", "Google Drive (Lưu trữ)"],
+      "evidence": "Baitap/bai4.pdf",
+      "outcomes": [
+        "Chương trình Python tính GPA chạy ổn định, không lỗi, được đưa vào ứng dụng thực tế.",
+        "100% thành viên nhóm nắm bắt được tiến độ công việc nhờ bảng theo dõi tác vụ trực quan.",
+        "Phát triển vượt bậc kỹ năng làm việc nhóm từ xa và quản lý phiên bản code."
+      ],
+      "lessons": [
+        "Họp nhanh (Daily Standup) qua Discord giúp tháo gỡ nhanh các khúc mắc kỹ thuật của thành viên.",
+        "Việc phân chia mô-đun code rõ ràng ngay từ đầu giúp giảm thiểu tối đa xung đột khi ghép mã nguồn chung."
+      ],
+      "transition": "Làm việc nhóm hiệu quả giúp hoàn thành các dự án kỹ thuật phức tạp. Bước tiếp theo là học cách truyền thông sản phẩm đó đến cộng đồng thông qua kỹ năng sáng tạo nội dung số chuyên nghiệp."
+    },
+    {
+      "id": "c5",
+      "chapterNum": "CHƯƠNG 05",
+      "title": "Bài tập 2 - Bài 5: Sáng tạo nội dung số",
+      "subtitle": "Ứng dụng hệ thống AI tạo sinh kết hợp thiết kế Canva cho bài viết chuyên sâu IC Design",
+      "intro": "Chương này ghi lại quy trình ứng dụng tích hợp 3 công cụ AI tạo sinh (Gemini, DALL-E 3, Canva) để thiết kế một ấn phẩm truyền thông học thuật chuyên sâu với chủ đề lộ trình chinh phục lĩnh vực Thiết kế vi mạch (IC Design).",
+      "objectives": [
+        "Phối hợp nhịp nhàng các công cụ AI tạo văn bản, tạo ảnh và hỗ trợ dàn trang thiết kế.",
+        "Áp dụng nguyên tắc 'tác quyền tư duy': giữ vai trò định hướng nội dung và biên tập chính xác kỹ thuật phần cứng.",
+        "Đánh giá ưu nhược điểm thực tế của từng công cụ AI để rút ra quy trình làm việc tối ưu."
+      ],
+      "mainContent": [
+        "**Ý tưởng bài viết:** Viết bài phân tích học thuật 'Tư duy rễ cây - Hành trang bước vào thế giới IC Design' nhằm định hướng sinh viên năm nhất UET.",
+        "**Xây dựng nội dung (Gemini):** Sử dụng prompt tinh chỉnh để định hình dàn ý bài viết, nhấn mạnh kỹ năng lập trình hệ thống C/C++ và Linux.",
+        "**Sáng tạo hình ảnh (DALL-E 3):** Sinh ảnh vĩ mô về bảng mạch in (PCB) và vi mạch bán dẫn dưới kính lúp trong phòng thí nghiệm sạch.",
+        "**Dàn trang & Đồ họa (Canva):** Sử dụng Canva Magic Design để thiết kế bố cục tối giản với tông màu xanh dương và trắng chủ đạo, sử dụng font chữ Inter."
+      ],
+      "workflow": [
+        "Xác định chủ đề bài viết và đối tượng sinh viên năm nhất ngành Kỹ thuật Máy tính.",
+        "Sử dụng Gemini lên dàn ý, sau đó tự viết lại 100% nội dung để đảm bảo tính chuyên môn thực tế.",
+        "Viết mô tả prompt chi tiết trên DALL-E 3 để tạo các hình ảnh silicon wafer và PCB thực tế.",
+        "Đưa văn bản và hình ảnh lên Canva, thiết lập lưới thiết kế (grid) và căn chỉnh lề thủ công.",
+        "Xuất bản tài liệu dạng PDF và chụp lại các bước thực hiện đưa vào báo cáo."
+      ],
+      "tools": ["Canva AI & Canva Pro", "Google Gemini", "DALL-E 3 (Dành cho thiết kế hình ảnh)", "Figma"],
+      "evidence": "Baitap/bai5.pdf",
+      "outcomes": [
+        "Ấn phẩm truyền thông học thuật 'Tư duy rễ cây' có thiết kế chuyên nghiệp tương đương chuẩn Behance.",
+        "Bài viết chuyên sâu thu hút sự quan tâm lớn từ sinh viên khóa dưới nhờ nội dung thực tế và hình ảnh bắt mắt.",
+        "Làm chủ quy trình làm việc tích hợp AI giúp tiết kiệm 70% thời gian thiết kế bố cục."
+      ],
+      "lessons": [
+        "Không nên sử dụng nguyên bản văn bản hay hình ảnh do AI tạo ra; sự biên tập của con người là bắt buộc để loại bỏ các lỗi 'ảo giác' vật lý (chân chip bị nối chéo).",
+        "Font chữ tối giản như Inter kết hợp khoảng trắng rộng rãi luôn mang lại cảm giác học thuật sang trọng."
+      ],
+      "transition": "Sự hỗ trợ của các công cụ AI giúp việc sáng tạo nội dung số trở nên vô cùng nhanh chóng. Tuy nhiên, điều này cũng đặt ra những thách thức lớn về đạo đức sử dụng công nghệ và sự liêm chính trong môi trường đại học."
+    },
+    {
+      "id": "c6",
+      "chapterNum": "CHƯƠNG 06",
+      "title": "Bài tập 4 - Bài 6: An toàn và liêm chính học thuật trong môi trường số",
+      "subtitle": "Nghiên cứu chính sách AI học đường và thực hành viết tiểu luận an ninh lương thực có trách nhiệm",
+      "intro": "Chương này tập trung vào khía cạnh đạo đức học thuật trong kỷ nguyên AI. Nghiên cứu chính sách sử dụng AI của các trường đại học lớn và thực hành viết bài tiểu luận khoa học với sự hỗ trợ có trách nhiệm của AI.",
+      "objectives": [
+        "Phân tích ranh giới giữa hỗ trợ hợp lý (Trợ lý ý tưởng) và gian lận học thuật (Outsource hoàn toàn tư duy).",
+        "Thực hành viết tiểu luận khoa học về biến đổi khí hậu kết hợp đối chiếu, xác thực số liệu chính thống.",
+        "Xây dựng bộ 6 nguyên tắc cá nhân về sử dụng AI có trách nhiệm và thiết kế sơ đồ Đèn giao thông học thuật."
+      ],
+      "mainContent": [
+        "**Chính sách AI học đường:** Xu hướng chuyển dịch từ cấm đoán sang 'thích ứng và quản lý rủi ro', yêu cầu sinh viên phải minh bạch trích dẫn công cụ sử dụng.",
+        "**Thực hành viết bài luận:** Viết bài 'Tác động của biến đổi khí hậu đến an ninh lương thực tại ĐBSCL'. Sử dụng Gemini lập dàn ý và viết nháp.",
+        "**Xác thực số liệu (Fact-checking):** Phát hiện số liệu giả định của AI và thay thế bằng số liệu thực tế từ báo cáo của Bộ Nông nghiệp & PTNT.",
+        "**Nguyên tắc cá nhân:** Thiết lập 6 nguyên tắc (Zero Trust với số liệu AI, Tự tư duy trước khi dùng AI, Minh bạch trích dẫn, Bảo vệ dữ liệu nhạy cảm...)."
+      ],
+      "workflow": [
+        "Nghiên cứu quy định và chính sách sử dụng AI của các cơ sở giáo dục đại học lớn.",
+        "Thực hiện viết bài luận 800 chữ về an ninh lương thực ĐBSCL với sự hỗ trợ của Gemini.",
+        "Tra cứu nguồn tin chính thống để đối chiếu số liệu diện tích lúa bị hại (41.900 ha) thay cho số liệu giả của AI.",
+        "Thêm phần tuyên bố minh bạch sử dụng AI ở cuối bài luận.",
+        "Xây dựng sơ đồ Đèn giao thông học thuật phân cấp hành vi sử dụng AI (Đỏ - Vàng - Xanh) và đưa vào báo cáo."
+      ],
+      "tools": ["Google Gemini", "Google Scholar (Tra cứu đối chiếu)", "Turnitin (Kiểm tra đạo văn)", "APA Citation Generator"],
+      "evidence": "Baitap/bai6.pdf",
+      "outcomes": [
+        "Bài tiểu luận đạt chuẩn liêm chính khoa học cao, vượt qua vòng kiểm duyệt Turnitin với tỷ lệ trùng lặp cực thấp.",
+        "Thiết lập được bộ quy tắc đạo đức sử dụng công nghệ rõ ràng cho bản thân.",
+        "Tạo ra sơ đồ Đèn giao thông học thuật trực quan được thầy cô đánh giá cao về tính thực tiễn."
+      ],
+      "lessons": [
+        "Liêm chính học thuật không phải là rào cản cấm đoán sử dụng công nghệ mới, mà là việc sử dụng nó một cách trung thực, có trích dẫn và chịu trách nhiệm giải trình.",
+        "Tư duy phản biện (Critical Thinking) là bộ lọc duy nhất giúp sinh viên đứng vững trước làn sóng thông tin do AI tạo sinh tạo ra."
+      ],
+      "transition": ""
+    }
+  ],
+  "skills": [
+    { "name": "Digital Literacy", "score": 92, "description": "Thao tác hệ điều hành chuyên nghiệp, tổ chức thư mục phân cấp khoa học và quản lý tài nguyên số." },
+    { "name": "AI Literacy", "score": 88, "description": "Hiểu cấu trúc mô hình AI, phân loại thuật toán, nhận thức rõ hiện tượng ảo giác và giới hạn của AI." },
+    { "name": "Prompt Engineering", "score": 95, "description": "Thiết lập các cấu trúc câu lệnh tối ưu (Few-shot, Chain-of-thought, Role-playing) phục vụ học tập tại UET." },
+    { "name": "Research Skills", "score": 90, "description": "Sử dụng toán tử tìm kiếm chuyên sâu, khai thác thư viện số và đánh giá nguồn tin học thuật theo chuẩn CRAAP." },
+    { "name": "Collaboration", "score": 85, "description": "Sử dụng hiệu quả Discord, Google Colab để làm việc nhóm, phân chia tác vụ và quản trị phiên bản code Python." },
+    { "name": "Content Creation", "score": 88, "description": "Thiết kế ấn phẩm truyền thông học thuật, slide báo cáo trên Canva/Figma kết hợp AI tạo sinh hình ảnh." },
+    { "name": "Critical Thinking", "score": 92, "description": "Phân tích độc lập, phản tư sâu sắc và sử dụng công nghệ có đạo đức, tuân thủ liêm chính khoa học." }
+  ],
+  "summary": {
+    "title": "TỔNG KẾT HỌC PHẦN",
+    "subtitle": "Hành trình Trải nghiệm năng lực số và Ứng dụng AI tại Trường Đại học Công nghệ",
+    "lessonsLearned": [
+      "Năng lực công nghệ số không chỉ dừng lại ở lý thuyết sách vở; nó đòi hỏi sự cọ xát thực tế liên tục qua các bài tập dự án nhóm để biến tri thức thành năng lực làm việc thực thụ.",
+      "Làm chủ AI không phải là học cách phụ thuộc vào nó, mà là học cách đặt câu hỏi thông minh, tư duy phản biện để sàng lọc kết quả đầu ra và sử dụng nó một cách có đạo đức."
+    ],
+    "challenges": [
+      "Quản lý thời gian khi làm việc nhóm trực tuyến đôi khi gặp khó khăn do phân chia công việc không đều hoặc xung đột trong quá trình ghép code.",
+      "Việc làm quen với các cú pháp câu lệnh prompt nâng cao và kiểm soát định dạng đầu ra của AI thời gian đầu khá phức tạp."
+    ],
+    "solutions": [
+      "Ứng dụng triệt để quy trình Kanban hàng tuần qua Discord giúp các thành viên nhóm theo kịp tiến độ và dễ dàng ghép mô-đun code.",
+      "Thực hành xây dựng bảng ghi nhớ (Cheat Sheet) các toán tử tìm kiếm nâng cao và quy tắc prompt thông dụng."
+    ],
+    "achievements": [
+      "Đạt điểm số xuất sắc trong tất cả 6 bài thực hành lớn môn học.",
+      "Xây dựng thành công tư duy hệ thống và thói quen làm việc dựa trên dữ liệu chuẩn xác."
+    ],
+    "futureGoals": [
+      "Tiếp tục nghiên cứu chuyên sâu về các công cụ tự động hóa viết code và phân tích dữ liệu phục vụ nghiên cứu khoa học.",
+      "Tích hợp các công cụ AI vào các đồ án chuyên ngành Thiết kế vi mạch (IC Design) trong tương lai."
+    ]
+  },
+  "appendix": {
+    "title": "PHỤ LỤC",
+    "subtitle": "Trung tâm Tài nguyên và Kho lưu trữ Minh chứng Học thuật",
+    "documents": [
+      {
+        "title": "Báo cáo Bài tập 1: Máy tính & Thiết bị ngoại vi",
+        "file": "Baitap/bai1.pdf",
+        "type": "PDF",
+        "size": "770 KB",
+        "desc": "Thực hành các thao tác quản lý tệp tin, đổi tên, sao chép và khôi phục dữ liệu trên ổ đĩa D.",
+        "date": "05/09/2025"
+      },
+      {
+        "title": "Báo cáo Bài tập 2: Khai thác Dữ liệu & Thông tin",
+        "file": "Baitap/bai2.pdf",
+        "type": "PDF",
+        "size": "377 KB",
+        "desc": "Bản thiết kế cấu trúc thư mục phân cấp DATA_TRONGLINH, quy tắc đặt tên và chiến lược Backup 3-2-1.",
+        "date": "20/09/2025"
+      },
+      {
+        "title": "Báo cáo Bài tập 3: Tổng quan về Trí tuệ nhân tạo",
+        "file": "Baitap/bai3.pdf",
+        "type": "PDF",
+        "size": "590 KB",
+        "desc": "Thực hành Prompt Engineering 3 cấp độ giải quyết tác vụ học thuật Java, Đại số và Toán rời rạc.",
+        "date": "10/10/2025"
+      },
+      {
+        "title": "Báo cáo Bài tập 4: Giao tiếp & Hợp tác số",
+        "file": "Baitap/bai4.pdf",
+        "type": "PDF",
+        "size": "531 KB",
+        "desc": "Báo cáo hợp tác trực tuyến qua Discord/Colab trong dự án viết code Python tính điểm GPA nhóm.",
+        "date": "30/10/2025"
+      },
+      {
+        "title": "Báo cáo Bài tập 5: Sáng tạo Nội dung số",
+        "file": "Baitap/bai5.pdf",
+        "type": "PDF",
+        "size": "518 KB",
+        "desc": "Ấn phẩm truyền thông Thiết kế vi mạch IC Design sử dụng tích hợp Gemini, DALL-E 3 và Canva.",
+        "date": "15/11/2025"
+      },
+      {
+        "title": "Báo cáo Bài tập 6: An toàn & Liêm chính học thuật",
+        "file": "Baitap/bai6.pdf",
+        "type": "PDF",
+        "size": "4.02 MB",
+        "desc": "Viết tiểu luận khoa học an ninh lương thực ĐBSCL sử dụng AI có trách nhiệm và 6 nguyên tắc liêm chính.",
+        "date": "05/12/2025"
+      }
+    ]
+  }
+}
